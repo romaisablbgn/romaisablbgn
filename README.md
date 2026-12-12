@@ -15,4 +15,4 @@ I'm a management accounting graduate (2023) who spent the first 23 years of life
 
 You can find me elsewhere with @romaisablbgn
 
-<img src="https://komarev.com/ghpvc/?username=romaisablbgn&color=38bdf8&style=flat" alt="Profile views"
+<img src="https://komarev.com/ghpvc/?username=romaisablbgn&color=38bdf8&style=flat" alt="Profile views">
