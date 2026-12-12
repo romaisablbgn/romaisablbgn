@@ -2,7 +2,7 @@
 
 I'm a management accounting graduate (2023) who spent the first 23 years of life along the Rio Grande de Mindanao. I worked almost 3 years in the sugar industry, and now I'm transitioning to data science with a master's in Kuala Lumpur, Malaysia. My interests are agriculture and fintech.
 
-## my tech stack
+## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
@@ -15,4 +15,4 @@ I'm a management accounting graduate (2023) who spent the first 23 years of life
 
 You can find me elsewhere with @romaisablbgn
 
-<img src="https://komarev.com/ghpvc/?username=romaisablbgn&color=38bdf8&style=flat" alt="Profile views">
+<img src="https://komarev.com/ghpvc/?username=romaisablbgn&color=38bdf8&style=flat" alt="Profile views"
