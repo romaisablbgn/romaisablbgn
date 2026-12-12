@@ -1,6 +1,8 @@
 # hello! welcome to my github space
 
-I'm a management accounting graduate (2023) who spent the first 23 years of life along the Rio Grande de Mindanao. I worked almost 3 years in the sugar industry, and now I'm transitioning to data science with a master's in Kuala Lumpur, Malaysia. My interests are agriculture and fintech.
+I'm a management accounting graduate (2023) who spent the first 23 years of life along the Rio Grande de Mindanao. I worked almost 3 years in the sugar industry, freelanced as a web designer, and now transitioning to data science through a master's program in Kuala Lumpur, Malaysia. 
+
+My interests are agriculture and fintech.
 
 ## Tech Stack
 
@@ -13,6 +15,6 @@ I'm a management accounting graduate (2023) who spent the first 23 years of life
 ![SQL](https://img.shields.io/badge/SQL-4479A1)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
 
-You can find me elsewhere with @romaisablbgn
+You can find me elsewhere as @romaisablbgn
 
 <img src="https://komarev.com/ghpvc/?username=romaisablbgn&color=38bdf8&style=flat" alt="Profile views">
